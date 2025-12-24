@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Weather Application">
+    <title>WeatherHub - Premium Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <h1><i class="fas fa-cloud"></i> WeatherHub</h1>
+        <p> Weather Intelligence</p>
+    </div>
+    
+</header>
+
+<div class="container">
+    <div class="search-section">
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Search for a city..." autocomplete="off">
+            <button onclick="getWeather()" class="search-btn">
+                <i class="fas fa-search"></i> Search
+            </button>
+        </div>
+    </div>
+
+    <div id="result" class="result-section"></div>
+    <div id="loading" class="loading"></div>
+    <div id="error" class="error-message"></div>
+</div>
+
+<footer class="footer">
+    <p>&copy; 2025 WeatherHub. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+ 
